@@ -1,0 +1,82 @@
+name: Validate, forecast and publish
+on:
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+    inputs:
+      refresh:
+        description: 'Refresh official provider before building (requires token)'
+        type: boolean
+        default: true
+      history:
+        description: 'Download and evaluate historical CSV archive (requires permission to use data)'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: laliga-production
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Fetch and validate official snapshot
+        if: github.event_name == 'schedule' || inputs.refresh
+        env:
+          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+        run: python refresh.py
+      - name: Optional enrichment
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: |
+          if [ -n "$API_FOOTBALL_KEY" ]; then python enrich.py || echo 'Provider unavailable; no new enrichment published'; fi
+      - name: Historical evaluation (manual)
+        if: github.event_name == 'workflow_dispatch' && inputs.history
+        run: python history.py --download
+      - name: Simulate and validate
+        run: |
+          python rebuild.py
+          python -m unittest test_engine.py
+          python archive.py
+          python package.py
+          node smoke.js
+      - name: Optional market reference
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: |
+          if [ -n "$ODDS_API_KEY" ]; then python market_refresh.py || echo "Market unavailable; keeping prior archive"; fi
+          python add_v4.py
+          node smoke.js
+      - name: Save validated forecast archive
+        run: |
+          git config user.name 'predict360-bot'
+          git config user.email 'predict360-bot@users.noreply.github.com'
+          git add snapshot.json data.json archive/ history/ history_report.json public_reference.json
+          if ! git diff --cached --quiet; then git commit -m 'Validated forecast snapshot'; git push; fi
+      - name: Prepare public assets
+        run: |
+          mkdir -p site
+          cp index.html sw.js manifest.webmanifest icon.png version.json site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish
+        id: deployment
+        uses: actions/deploy-pages@v4

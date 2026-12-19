@@ -1,0 +1,381 @@
+Date,HomeTeam,AwayTeam,FTHG,FTAG
+15/08/2024,Athletic,Getafe,1,1
+15/08/2024,Betis,Girona,1,1
+16/08/2024,Celta,Alavés,2,1
+16/08/2024,Las Palmas,Sevilla,2,2
+17/08/2024,Osasuna,Leganés,1,1
+17/08/2024,Valencia,Barcelona,1,2
+18/08/2024,Real Sociedad,Rayo,1,2
+18/08/2024,Mallorca,Real Madrid,1,1
+19/08/2024,Valladolid,Espanyol,1,0
+19/08/2024,Villarreal,Atlético,2,2
+23/08/2024,Celta,Valencia,3,1
+23/08/2024,Sevilla,Villarreal,1,2
+24/08/2024,Osasuna,Mallorca,1,0
+24/08/2024,Barcelona,Athletic,2,1
+24/08/2024,Getafe,Rayo,0,0
+24/08/2024,Espanyol,Real Sociedad,0,1
+25/08/2024,Real Madrid,Valladolid,3,0
+25/08/2024,Leganés,Las Palmas,2,1
+25/08/2024,Alavés,Betis,0,0
+25/08/2024,Atlético,Girona,3,0
+26/08/2024,Villarreal,Celta,4,3
+27/08/2024,Mallorca,Sevilla,0,0
+27/08/2024,Rayo,Barcelona,1,2
+28/08/2024,Athletic,Valencia,1,0
+28/08/2024,Valladolid,Leganés,0,0
+28/08/2024,Atlético,Espanyol,0,0
+28/08/2024,Real Sociedad,Alavés,1,2
+29/08/2024,Girona,Osasuna,4,0
+29/08/2024,Las Palmas,Real Madrid,1,1
+31/08/2024,Barcelona,Valladolid,7,0
+31/08/2024,Athletic,Atlético,0,1
+31/08/2024,Espanyol,Rayo,2,1
+31/08/2024,Leganés,Mallorca,0,1
+31/08/2024,Valencia,Villarreal,1,1
+01/09/2024,Osasuna,Celta,3,2
+01/09/2024,Alavés,Las Palmas,2,0
+01/09/2024,Sevilla,Girona,0,2
+01/09/2024,Getafe,Real Sociedad,0,0
+01/09/2024,Real Madrid,Betis,2,0
+13/09/2024,Betis,Leganés,2,0
+14/09/2024,Mallorca,Villarreal,1,2
+14/09/2024,Espanyol,Alavés,3,2
+14/09/2024,Sevilla,Getafe,1,0
+14/09/2024,Real Sociedad,Real Madrid,0,2
+15/09/2024,Celta,Valladolid,3,1
+15/09/2024,Girona,Barcelona,1,4
+15/09/2024,Las Palmas,Athletic,2,3
+15/09/2024,Atlético,Valencia,3,0
+16/09/2024,Rayo,Osasuna,3,1
+17/09/2024,Mallorca,Real Sociedad,1,0
+18/09/2024,Betis,Getafe,2,1
+19/09/2024,Leganés,Athletic,0,2
+20/09/2024,Alavés,Sevilla,2,1
+21/09/2024,Valladolid,Real Sociedad,0,0
+21/09/2024,Osasuna,Las Palmas,2,1
+21/09/2024,Valencia,Girona,2,0
+21/09/2024,Real Madrid,Espanyol,4,1
+22/09/2024,Getafe,Leganés,1,1
+22/09/2024,Athletic,Celta,3,1
+22/09/2024,Villarreal,Barcelona,1,5
+22/09/2024,Rayo,Atlético,1,1
+23/09/2024,Betis,Mallorca,1,2
+24/09/2024,Sevilla,Valladolid,2,1
+24/09/2024,Valencia,Osasuna,0,0
+24/09/2024,Real Madrid,Alavés,3,2
+25/09/2024,Girona,Rayo,0,0
+25/09/2024,Barcelona,Getafe,1,0
+26/09/2024,Espanyol,Villarreal,1,2
+26/09/2024,Las Palmas,Betis,1,1
+26/09/2024,Celta,Atlético,0,1
+27/09/2024,Valladolid,Mallorca,1,2
+28/09/2024,Getafe,Alavés,2,0
+28/09/2024,Rayo,Leganés,1,1
+28/09/2024,Real Sociedad,Valencia,3,0
+28/09/2024,Osasuna,Barcelona,4,2
+29/09/2024,Celta,Girona,1,1
+29/09/2024,Athletic,Sevilla,1,1
+29/09/2024,Betis,Espanyol,1,0
+29/09/2024,Atlético,Real Madrid,1,1
+30/09/2024,Villarreal,Las Palmas,3,1
+04/10/2024,Leganés,Valencia,0,0
+05/10/2024,Espanyol,Mallorca,2,1
+05/10/2024,Getafe,Osasuna,1,1
+05/10/2024,Valladolid,Rayo,1,2
+05/10/2024,Las Palmas,Celta,0,1
+05/10/2024,Real Madrid,Villarreal,2,0
+06/10/2024,Girona,Athletic,2,1
+06/10/2024,Alavés,Barcelona,0,3
+06/10/2024,Sevilla,Betis,1,0
+06/10/2024,Real Sociedad,Atlético,1,1
+18/10/2024,Alavés,Valladolid,2,3
+19/10/2024,Athletic,Espanyol,4,1
+19/10/2024,Osasuna,Betis,1,2
+19/10/2024,Girona,Real Sociedad,0,1
+19/10/2024,Celta,Real Madrid,1,2
+20/10/2024,Mallorca,Rayo,1,0
+20/10/2024,Atlético,Leganés,3,1
+20/10/2024,Villarreal,Getafe,1,1
+20/10/2024,Barcelona,Sevilla,5,1
+21/10/2024,Valencia,Las Palmas,2,3
+25/10/2024,Espanyol,Sevilla,0,2
+26/10/2024,Valladolid,Villarreal,1,2
+26/10/2024,Rayo,Alavés,1,0
+26/10/2024,Las Palmas,Girona,1,0
+26/10/2024,Real Madrid,Barcelona,0,4
+27/10/2024,Leganés,Celta,3,0
+27/10/2024,Getafe,Valencia,1,1
+27/10/2024,Betis,Atlético,1,0
+27/10/2024,Real Sociedad,Osasuna,0,2
+28/10/2024,Mallorca,Athletic,0,0
+01/11/2024,Alavés,Mallorca,1,0
+02/11/2024,Osasuna,Valladolid,1,0
+02/11/2024,Girona,Leganés,4,3
+03/11/2024,Atlético,Las Palmas,2,0
+03/11/2024,Barcelona,Espanyol,3,1
+03/11/2024,Sevilla,Real Sociedad,0,2
+03/11/2024,Athletic,Betis,1,1
+04/11/2024,Celta,Getafe,1,0
+08/11/2024,Rayo,Las Palmas,1,3
+09/11/2024,Real Madrid,Osasuna,4,0
+09/11/2024,Villarreal,Alavés,3,0
+09/11/2024,Leganés,Sevilla,1,0
+10/11/2024,Betis,Celta,2,2
+10/11/2024,Mallorca,Atlético,0,1
+10/11/2024,Getafe,Girona,0,1
+10/11/2024,Valladolid,Athletic,1,1
+10/11/2024,Real Sociedad,Barcelona,1,0
+22/11/2024,Getafe,Valladolid,2,0
+23/11/2024,Valencia,Betis,4,2
+23/11/2024,Atlético,Alavés,2,1
+23/11/2024,Girona,Espanyol,4,1
+23/11/2024,Las Palmas,Mallorca,2,3
+23/11/2024,Celta,Barcelona,2,2
+24/11/2024,Osasuna,Villarreal,2,2
+24/11/2024,Sevilla,Rayo,1,0
+24/11/2024,Leganés,Real Madrid,0,3
+24/11/2024,Athletic,Real Sociedad,1,0
+29/11/2024,Mallorca,Valencia,2,1
+30/11/2024,Barcelona,Las Palmas,1,2
+30/11/2024,Alavés,Leganés,1,1
+30/11/2024,Espanyol,Celta,3,1
+30/11/2024,Valladolid,Atlético,0,5
+01/12/2024,Villarreal,Girona,2,2
+01/12/2024,Real Madrid,Getafe,2,0
+01/12/2024,Rayo,Athletic,1,2
+01/12/2024,Real Sociedad,Betis,2,0
+02/12/2024,Sevilla,Osasuna,1,1
+03/12/2024,Mallorca,Barcelona,1,5
+04/12/2024,Athletic,Real Madrid,2,1
+06/12/2024,Celta,Mallorca,2,0
+07/12/2024,Las Palmas,Valladolid,2,1
+07/12/2024,Betis,Barcelona,2,2
+07/12/2024,Valencia,Rayo,0,1
+07/12/2024,Girona,Real Madrid,0,3
+08/12/2024,Leganés,Real Sociedad,0,3
+08/12/2024,Athletic,Villarreal,2,0
+08/12/2024,Osasuna,Alavés,2,2
+08/12/2024,Atlético,Sevilla,4,3
+09/12/2024,Getafe,Espanyol,1,0
+13/12/2024,Valladolid,Valencia,1,0
+14/12/2024,Espanyol,Osasuna,0,0
+14/12/2024,Mallorca,Girona,2,1
+14/12/2024,Sevilla,Celta,1,0
+14/12/2024,Rayo,Real Madrid,3,3
+15/12/2024,Atlético,Getafe,1,0
+15/12/2024,Alavés,Athletic,1,1
+15/12/2024,Real Sociedad,Las Palmas,0,0
+15/12/2024,Villarreal,Betis,1,2
+15/12/2024,Barcelona,Leganés,0,1
+18/12/2024,Espanyol,Valencia,1,1
+18/12/2024,Villarreal,Rayo,1,1
+20/12/2024,Girona,Valladolid,3,0
+21/12/2024,Getafe,Mallorca,0,1
+21/12/2024,Celta,Real Sociedad,2,0
+21/12/2024,Osasuna,Athletic,1,2
+21/12/2024,Barcelona,Atlético,1,2
+22/12/2024,Valencia,Alavés,2,2
+22/12/2024,Real Madrid,Sevilla,4,2
+22/12/2024,Leganés,Villarreal,2,5
+22/12/2024,Las Palmas,Espanyol,1,0
+22/12/2024,Betis,Rayo,1,1
+03/01/2025,Valencia,Real Madrid,1,2
+10/01/2025,Rayo,Celta,2,1
+11/01/2025,Alavés,Girona,0,1
+11/01/2025,Valladolid,Betis,1,0
+11/01/2025,Espanyol,Leganés,1,1
+11/01/2025,Sevilla,Valencia,1,1
+12/01/2025,Las Palmas,Getafe,1,2
+12/01/2025,Atlético,Osasuna,1,0
+13/01/2025,Real Sociedad,Villarreal,1,0
+17/01/2025,Espanyol,Valladolid,2,1
+18/01/2025,Girona,Sevilla,1,2
+18/01/2025,Leganés,Atlético,1,0
+18/01/2025,Betis,Alavés,1,3
+18/01/2025,Getafe,Barcelona,1,1
+19/01/2025,Celta,Athletic,1,2
+19/01/2025,Real Madrid,Las Palmas,4,1
+19/01/2025,Osasuna,Rayo,1,1
+19/01/2025,Valencia,Real Sociedad,1,0
+20/01/2025,Villarreal,Mallorca,4,0
+24/01/2025,Las Palmas,Osasuna,1,1
+25/01/2025,Mallorca,Betis,0,1
+25/01/2025,Atlético,Villarreal,1,1
+25/01/2025,Sevilla,Espanyol,1,1
+25/01/2025,Valladolid,Real Madrid,0,3
+26/01/2025,Rayo,Girona,2,1
+26/01/2025,Real Sociedad,Getafe,0,3
+26/01/2025,Athletic,Leganés,0,0
+26/01/2025,Barcelona,Valencia,7,1
+27/01/2025,Alavés,Celta,1,1
+31/01/2025,Leganés,Rayo,0,1
+01/02/2025,Getafe,Sevilla,0,0
+01/02/2025,Villarreal,Valladolid,5,1
+01/02/2025,Atlético,Mallorca,2,0
+01/02/2025,Espanyol,Real Madrid,1,0
+02/02/2025,Barcelona,Alavés,1,0
+02/02/2025,Valencia,Celta,2,1
+02/02/2025,Osasuna,Real Sociedad,2,1
+02/02/2025,Betis,Athletic,2,2
+03/02/2025,Girona,Las Palmas,2,1
+07/02/2025,Rayo,Valladolid,1,0
+08/02/2025,Celta,Betis,3,2
+08/02/2025,Athletic,Girona,3,0
+08/02/2025,Las Palmas,Villarreal,1,2
+08/02/2025,Real Madrid,Atlético,1,1
+09/02/2025,Alavés,Getafe,0,1
+09/02/2025,Valencia,Leganés,2,0
+09/02/2025,Real Sociedad,Espanyol,2,1
+09/02/2025,Sevilla,Barcelona,1,4
+10/02/2025,Mallorca,Osasuna,1,1
+14/02/2025,Girona,Getafe,1,2
+15/02/2025,Leganés,Alavés,3,3
+15/02/2025,Osasuna,Real Madrid,1,1
+15/02/2025,Atlético,Celta,1,1
+15/02/2025,Villarreal,Valencia,1,1
+16/02/2025,Espanyol,Athletic,1,1
+16/02/2025,Valladolid,Sevilla,0,4
+16/02/2025,Mallorca,Las Palmas,3,1
+16/02/2025,Betis,Real Sociedad,3,0
+17/02/2025,Barcelona,Rayo,1,0
+21/02/2025,Celta,Osasuna,1,0
+22/02/2025,Alavés,Espanyol,0,1
+22/02/2025,Rayo,Villarreal,0,1
+22/02/2025,Valencia,Atlético,0,3
+22/02/2025,Las Palmas,Barcelona,0,2
+23/02/2025,Athletic,Valladolid,7,1
+23/02/2025,Real Madrid,Girona,2,0
+23/02/2025,Getafe,Betis,1,2
+23/02/2025,Real Sociedad,Leganés,3,0
+24/02/2025,Sevilla,Mallorca,1,1
+28/02/2025,Valladolid,Las Palmas,1,1
+01/03/2025,Girona,Celta,2,2
+01/03/2025,Rayo,Sevilla,1,1
+01/03/2025,Betis,Real Madrid,2,1
+01/03/2025,Atlético,Athletic,1,0
+02/03/2025,Leganés,Getafe,1,0
+02/03/2025,Barcelona,Real Sociedad,4,0
+02/03/2025,Mallorca,Alavés,1,1
+02/03/2025,Osasuna,Valencia,3,3
+08/03/2025,Celta,Leganés,2,1
+08/03/2025,Alavés,Villarreal,1,0
+08/03/2025,Valencia,Valladolid,2,1
+09/03/2025,Getafe,Atlético,2,1
+09/03/2025,Real Madrid,Rayo,2,1
+09/03/2025,Athletic,Mallorca,1,1
+09/03/2025,Betis,Las Palmas,1,0
+09/03/2025,Real Sociedad,Sevilla,0,1
+10/03/2025,Espanyol,Girona,1,1
+14/03/2025,Las Palmas,Alavés,2,2
+15/03/2025,Valladolid,Celta,0,1
+15/03/2025,Mallorca,Espanyol,2,1
+15/03/2025,Villarreal,Real Madrid,1,2
+15/03/2025,Girona,Valencia,1,1
+16/03/2025,Leganés,Betis,2,3
+16/03/2025,Sevilla,Athletic,0,1
+16/03/2025,Osasuna,Getafe,1,2
+16/03/2025,Rayo,Real Sociedad,2,2
+16/03/2025,Atlético,Barcelona,2,4
+27/03/2025,Barcelona,Osasuna,3,0
+29/03/2025,Real Sociedad,Valladolid,2,1
+29/03/2025,Espanyol,Atlético,1,1
+29/03/2025,Alavés,Rayo,0,2
+29/03/2025,Real Madrid,Leganés,3,2
+30/03/2025,Getafe,Villarreal,1,2
+30/03/2025,Barcelona,Girona,4,1
+30/03/2025,Athletic,Osasuna,0,0
+30/03/2025,Valencia,Mallorca,1,0
+30/03/2025,Betis,Sevilla,2,1
+31/03/2025,Celta,Las Palmas,1,1
+04/04/2025,Rayo,Espanyol,0,4
+05/04/2025,Girona,Alavés,0,1
+05/04/2025,Real Madrid,Valencia,1,2
+05/04/2025,Mallorca,Celta,1,2
+05/04/2025,Barcelona,Betis,1,1
+06/04/2025,Las Palmas,Real Sociedad,1,3
+06/04/2025,Sevilla,Atlético,1,2
+06/04/2025,Valladolid,Getafe,0,4
+06/04/2025,Villarreal,Athletic,0,0
+07/04/2025,Leganés,Osasuna,1,1
+11/04/2025,Valencia,Sevilla,1,0
+12/04/2025,Real Sociedad,Mallorca,0,2
+12/04/2025,Getafe,Las Palmas,1,3
+12/04/2025,Celta,Espanyol,0,2
+12/04/2025,Leganés,Barcelona,0,1
+13/04/2025,Osasuna,Girona,2,1
+13/04/2025,Alavés,Real Madrid,0,1
+13/04/2025,Betis,Villarreal,1,2
+13/04/2025,Athletic,Rayo,3,1
+14/04/2025,Atlético,Valladolid,4,2
+18/04/2025,Espanyol,Getafe,1,0
+19/04/2025,Rayo,Valencia,1,1
+19/04/2025,Barcelona,Celta,4,3
+19/04/2025,Mallorca,Leganés,0,0
+19/04/2025,Las Palmas,Atlético,1,0
+20/04/2025,Valladolid,Osasuna,2,3
+20/04/2025,Villarreal,Real Sociedad,2,2
+20/04/2025,Sevilla,Alavés,1,1
+20/04/2025,Real Madrid,Athletic,1,0
+21/04/2025,Girona,Betis,1,3
+22/04/2025,Valencia,Espanyol,1,1
+22/04/2025,Barcelona,Mallorca,1,0
+23/04/2025,Athletic,Las Palmas,1,0
+23/04/2025,Celta,Villarreal,3,0
+23/04/2025,Alavés,Real Sociedad,1,0
+23/04/2025,Getafe,Real Madrid,0,1
+24/04/2025,Osasuna,Sevilla,1,0
+24/04/2025,Leganés,Girona,1,1
+24/04/2025,Atlético,Rayo,3,0
+24/04/2025,Betis,Valladolid,5,1
+27/04/2025,Villarreal,Espanyol,1,0
+02/05/2025,Rayo,Getafe,1,0
+03/05/2025,Alavés,Atlético,0,0
+03/05/2025,Villarreal,Osasuna,4,2
+03/05/2025,Las Palmas,Valencia,2,3
+03/05/2025,Valladolid,Barcelona,1,2
+04/05/2025,Real Madrid,Celta,3,2
+04/05/2025,Sevilla,Leganés,2,2
+04/05/2025,Espanyol,Betis,1,2
+04/05/2025,Real Sociedad,Athletic,0,0
+05/05/2025,Girona,Mallorca,1,0
+09/05/2025,Las Palmas,Rayo,0,1
+10/05/2025,Valencia,Getafe,3,0
+10/05/2025,Celta,Sevilla,3,2
+10/05/2025,Girona,Villarreal,0,1
+10/05/2025,Mallorca,Valladolid,2,1
+10/05/2025,Atlético,Real Sociedad,4,0
+11/05/2025,Leganés,Espanyol,3,2
+11/05/2025,Barcelona,Real Madrid,4,3
+11/05/2025,Athletic,Alavés,1,0
+11/05/2025,Betis,Osasuna,1,1
+13/05/2025,Valladolid,Girona,0,1
+13/05/2025,Real Sociedad,Celta,0,1
+13/05/2025,Sevilla,Las Palmas,1,0
+14/05/2025,Alavés,Valencia,1,0
+14/05/2025,Villarreal,Leganés,3,0
+14/05/2025,Real Madrid,Mallorca,2,1
+15/05/2025,Osasuna,Atlético,2,0
+15/05/2025,Rayo,Betis,2,2
+15/05/2025,Getafe,Athletic,0,2
+15/05/2025,Espanyol,Barcelona,0,2
+18/05/2025,Osasuna,Espanyol,2,0
+18/05/2025,Atlético,Betis,4,1
+18/05/2025,Barcelona,Villarreal,2,3
+18/05/2025,Celta,Rayo,1,2
+18/05/2025,Mallorca,Getafe,1,2
+18/05/2025,Real Sociedad,Girona,3,2
+18/05/2025,Valladolid,Alavés,0,1
+18/05/2025,Sevilla,Real Madrid,0,2
+18/05/2025,Las Palmas,Leganés,0,1
+18/05/2025,Valencia,Athletic,0,1
+23/05/2025,Betis,Valencia,1,1
+24/05/2025,Real Madrid,Real Sociedad,2,0
+24/05/2025,Leganés,Valladolid,3,0
+24/05/2025,Espanyol,Las Palmas,2,0
+24/05/2025,Alavés,Osasuna,1,1
+24/05/2025,Getafe,Celta,1,2
+24/05/2025,Rayo,Mallorca,0,0
+25/05/2025,Girona,Atlético,0,4
+25/05/2025,Villarreal,Sevilla,4,2
+25/05/2025,Athletic,Barcelona,0,3
