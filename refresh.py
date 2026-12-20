@@ -33,8 +33,9 @@ def secondary_check(matches, season):
         with urllib.request.urlopen(url,timeout=20) as response: rows=json.load(response)['matches']
         seen=set(); differences=[]; unknown=set()
         for row in rows:
-            ft=row.get('score',{}).get('ft')
-            if not isinstance(ft,list) or len(ft)!=2: continue
+            score=row.get('score')
+            ft=score.get('ft') if isinstance(score,dict) else score
+            if not isinstance(ft,list) or len(ft)!=2 or any(type(g) is not int or g<0 for g in ft): continue
             h,a=(aliases.get(norm(row[k])) for k in ('team1','team2'))
             if h is None or a is None:
                 unknown.update(row[k] for k in ('team1','team2') if norm(row[k]) not in aliases);continue
@@ -45,7 +46,7 @@ def secondary_check(matches, season):
         print(f'OpenFootball: {len(seen & primary.keys())}/{len(primary)} finales comparables; {len(differences)} discrepancias; nombres sin resolver: {sorted(unknown)}',flush=True)
         for diff in differences: print('Contraste secundario:',diff,flush=True)
         return {'source':url,'compared':len(seen & primary.keys()),'primaryFinals':len(primary),'differences':len(differences),'unmapped':sorted(unknown)}
-    except (OSError,ValueError,KeyError,TypeError) as exc:
+    except (OSError,ValueError,KeyError,TypeError,AttributeError) as exc:
         print(f'Fuente secundaria no disponible: {exc}',flush=True)
         return {'source':url,'status':'unavailable'}
 
