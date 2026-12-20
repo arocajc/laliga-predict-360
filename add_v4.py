@@ -5,7 +5,7 @@ reference=json.load(open(P/'public_reference.json'));snap=json.load(open(P/'snap
 # Reuse original packaging (including advanced provider integration) then add V4 features.
 base=(P/'index.html').read_text();pattern=r'const D=(.*?);\s*\nconst T=';m=re.search(pattern,base,re.S)
 assert m,'data marker missing'
-old=json.loads(m.group(1));old['publicReference']=reference;old['interfaceVersion']='4.0';old['buildId']=hashlib.sha256(json.dumps(old,sort_keys=True,ensure_ascii=False).encode()).hexdigest()[:16]
+old=json.loads(m.group(1));old['publicReference']=reference;old['interfaceVersion']='4.0';old['forecastGeneratedAt']=dt.datetime.now(dt.timezone.utc).isoformat();old['secondaryCheck']=snap.get('secondaryCheck');old['buildId']=hashlib.sha256(json.dumps(old,sort_keys=True,ensure_ascii=False).encode()).hexdigest()[:16]
 serialized=json.dumps(old,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
 base=base[:m.start(1)]+serialized+base[m.end(1):]
 base=base.replace("'Histórico','Datos y control']","'Histórico','Mercado','xG','Datos y control']").replace('V3 PRO · <span','V4 PRO · <span').replace('LaLiga Predict 360 · V3 PRO','LaLiga Predict 360 · V4 PRO')
@@ -14,6 +14,9 @@ else if(tab==='xG'){const x=D.publicReference.xg;s=`<div class="card"><h2>Goles 
 '''
 assert "$('#main').innerHTML=s}" in base
 base=base.replace("$('#main').innerHTML=s}",js+"$('#main').innerHTML=s}",1)
+# Show timestamps from the actual validated build, not the device clock.
+base=base.replace('</header>', '<p id="freshness" class="muted" aria-live="polite"></p></header>',1)
+base=base.replace('</body>', '''<script>(()=>{const el=document.getElementById("freshness");const fmt=v=>{const d=new Date(v);return Number.isNaN(d.getTime())?String(v||"No disponible"):d.toLocaleString("es-ES",{timeZone:"Europe/Madrid"})};el.textContent="Datos validados: "+fmt(D.snapshotDate)+" · Simulación completada: "+fmt(D.forecastGeneratedAt)+" (hora peninsular)";const t=new Date(D.snapshotDate).getTime();if(Number.isFinite(t)&&Date.now()-t>86400000)el.textContent+=" · Datos de hace más de 24 h";})()</script></body>''',1)
 # User-controlled refresh when new build is available. iOS does not guarantee background activity.
 update='''<script>(()=>{if(location.protocol==='file:')return;let busy=false;async function check(){if(busy||document.visibilityState==='hidden')return;busy=true;try{const r=await fetch('./version.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const v=await r.json();if(v.buildId!==D.buildId){let b=document.getElementById('update-banner');if(!b){b=document.createElement('button');b.id='update-banner';b.textContent='Nueva actualización disponible · tocar para cargar';b.style.cssText='position:fixed;bottom:12px;left:12px;right:12px;z-index:9999;background:#51e2a5;color:#0b1220;padding:14px;border:0;border-radius:12px;font-weight:700';b.onclick=()=>location.reload();document.body.appendChild(b)}}}catch(e){}finally{busy=false}}document.addEventListener('visibilitychange',check);window.addEventListener('online',check);setInterval(check,60000);check()})()</script>'''
 # Do not reload over active simulator; prompt when open. Network-first navigation loads fresh HTML on next launch.
