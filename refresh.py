@@ -15,6 +15,40 @@ P=pathlib.Path(__file__).parent
 
 def get(path,token):
     req=urllib.request.Request('https://api.football-data.org/v4/'+path,headers={'X-Auth-Token':token});return json.load(urllib.request.urlopen(req,timeout=30))
+def secondary_check(matches, season):
+    # Diagnostic only: incomplete community data must never override official validation.
+    url=f'https://raw.githubusercontent.com/openfootball/football.json/master/{season}-{str(season+1)[-2:]}/es.1.json'
+    def norm(name):
+        return ''.join(c for c in unicodedata.normalize('NFKD',name.casefold()) if c.isalnum() and not unicodedata.combining(c))
+    aliases={}
+    for m in matches:
+        for t in (m['homeTeam'],m['awayTeam']):
+            for key in ('name','shortName'):
+                if t.get(key): aliases[norm(t[key])]=t['id']
+    extra={'Real Racing Club de Santander':'Racing','RC Deportivo La Coruña':'Deportivo','RCD Espanyol de Barcelona':'Espanyol','Real Sociedad de Fútbol':'Real Sociedad','Real Betis Balompié':'Betis','Club Atlético de Madrid':'Atlético','RC Celta de Vigo':'Celta','Rayo Vallecano de Madrid':'Rayo'}
+    for full, short in extra.items():
+        if norm(short) in aliases: aliases.setdefault(norm(full),aliases[norm(short)])
+    primary={(m['homeTeam']['id'],m['awayTeam']['id']):(m['score']['fullTime']['home'],m['score']['fullTime']['away']) for m in matches if m['status']=='FINISHED'}
+    try:
+        with urllib.request.urlopen(url,timeout=20) as response: rows=json.load(response)['matches']
+        seen=set(); differences=[]; unknown=set()
+        for row in rows:
+            ft=row.get('score',{}).get('ft')
+            if not isinstance(ft,list) or len(ft)!=2: continue
+            h,a=(aliases.get(norm(row[k])) for k in ('team1','team2'))
+            if h is None or a is None:
+                unknown.update(row[k] for k in ('team1','team2') if norm(row[k]) not in aliases);continue
+            pair=(h,a)
+            if pair in seen: raise ValueError('Partido secundario duplicado')
+            seen.add(pair)
+            if primary.get(pair)!=tuple(ft): differences.append((row['team1'],row['team2'],primary.get(pair),ft))
+        print(f'OpenFootball: {len(seen & primary.keys())}/{len(primary)} finales comparables; {len(differences)} discrepancias; nombres sin resolver: {sorted(unknown)}',flush=True)
+        for diff in differences: print('Contraste secundario:',diff,flush=True)
+        return {'source':url,'compared':len(seen & primary.keys()),'primaryFinals':len(primary),'differences':len(differences),'unmapped':sorted(unknown)}
+    except (OSError,ValueError,KeyError,TypeError) as exc:
+        print(f'Fuente secundaria no disponible: {exc}',flush=True)
+        return {'source':url,'status':'unavailable'}
+
 def fetch(token,season=2026):
     root=f'competitions/PD/';m=get(root+f'matches?season={season}',token)['matches'];stand=get(root+f'standings?season={season}',token)['standings'];table=next(s['table'] for s in stand if s['type']=='TOTAL');ids=[r['team']['id'] for r in table];idx={v:i for i,v in enumerate(ids)};names=[r['team']['shortName'] or r['team']['name'] for r in table];played=[];fixtures=[];chron=[];start=dt.date(season,8,1)
     for x in m:
@@ -36,7 +70,9 @@ def fetch(token,season=2026):
         for name, actual, expected in zip(names, computed, s['standings']):
             if actual != expected:
                 print(f'{name}: marcadores={actual}, tabla={expected} (PTS,PJ,GF,GC)', flush=True)
+        secondary_check(m,season)
         raise
+    s['secondaryCheck']=secondary_check(m,season)
     return s
 if __name__=='__main__':
  token=os.environ.get('FOOTBALL_DATA_TOKEN');
