@@ -1,7 +1,10 @@
 name: Validate, forecast and publish
 on:
   schedule:
-    - cron: '17,47 * * * *'
+    - cron: '0 15 * * *'
+      timezone: 'Europe/Madrid'
+    - cron: '30 23 * * *'
+      timezone: 'Europe/Madrid'
   workflow_dispatch:
     inputs:
       refresh:
@@ -22,7 +25,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
